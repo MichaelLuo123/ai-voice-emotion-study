@@ -15,7 +15,6 @@ Presented at the UC San Diego HDSI Research Gallery Walk in 2026.
 
 ![HDSI Research Poster](HDSI_Research_Poster.png)
 
-[Download Research Poster (PDF)](UGS%20Poster%20Presentation%20-%20Michael%20Luo%2C%20Jiahe%20Qin.pptx.pdf?raw=true)
 
 ## Technologies
 
