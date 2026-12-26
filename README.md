@@ -13,7 +13,9 @@ This study investigates how linguistic content and vocal prosody influence emoti
 
 Presented at the UC San Diego HDSI Research Gallery Walk in 2026.
 
-[Download Research Poster (PDF)](https://raw.githubusercontent.com/MichaelLuo123/ai-voice-emotion-study/main/UGS%20Poster%20Presentation%20-%20Michael%20Luo%2C%20Jiahe%20Qin.pptx.pdf)
+![HDSI Research Poster](HDSI_Research_Poster.png)
+
+[Download Research Poster (PDF)](UGS%20Poster%20Presentation%20-%20Michael%20Luo%2C%20Jiahe%20Qin.pptx.pdf?raw=true)
 
 ## Technologies
 
