@@ -1,17 +1,20 @@
-# ai-voice-emotion-study
-Research Study for HDSI
+# Disentangling Emotional and Linguistic Cues in AI-Generated Voice
 
+Undergraduate research funded by the Halıcıoğlu Data Science Institute (HDSI) at UC San Diego.
+
+- **Researchers:** Michael Luo and Jiahe Qin
+- **Research Mentor:** Zhishang Luo
 
 ## Project Overview
-This project investigates how people perceive emotions in AI-generated speech by distinguishing the effects of linguistic content from vocal prosody (tone, pitch, rhythm). Using audio generated from ElevenLabs and Amazon Polly, we test whether emotional perception depends more on **what is said** or **how it is said**. Participants rate randomized audio clips on emotion, naturalness, and trust. Insights will guide the design of more human-centered and ethically responsible AI voice systems.
+
+This study investigates how linguistic content and vocal prosody influence emotional perception in AI-generated speech, examining whether listeners rely more on what is said or how it is said. The findings aim to inform the development of more human-centered and ethically responsible AI voice systems.
 
 ## Research Poster
 
-**Disentangling Emotional and Linguistic Cues in AI-Generated Voice**
+Presented at the UC San Diego HDSI Research Gallery Walk in 2026.
 
-Presented at the UC San Diego HDSI Research Gallery Walk (2026).
+[Download Research Poster (PDF)](https://raw.githubusercontent.com/MichaelLuo123/ai-voice-emotion-study/main/UGS%20Poster%20Presentation%20-%20Michael%20Luo%2C%20Jiahe%20Qin.pptx.pdf)
 
-- Authors: Michael Luo and Jiahe Qin
-- Research Mentor: Zhishang Luo
+## Technologies
 
-[Download Research Poster (PDF)](UGS%20Poster%20Presentation%20-%20Michael%20Luo%2C%20Jiahe%20Qin.pptx.pdf?raw=true)
+Python, Pandas, NumPy, Librosa, Scikit-learn, XGBoost, and Qualtrics.
